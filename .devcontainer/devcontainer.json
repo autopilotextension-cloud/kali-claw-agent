@@ -1,0 +1,10 @@
+{
+    "name": "Kali Linux OpenClaw",
+    "image": "kalilinux/kali-rolling",
+    "postCreateCommand": "apt-get update && apt-get install -y npm curl git python3 pip nmap && npm install -g openclaw@latest",
+    "customizations": {
+        "vscode": {
+            "extensions": ["ms-python.python"]
+        }
+    }
+}
